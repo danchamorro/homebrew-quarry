@@ -2,8 +2,7 @@ cask "quarry" do
   version "0.2.0-beta.9"
   sha256 "2d70a071eba95e9c317098938239fead0f358b8dc4f2f8c1e690e07636f50a75"
 
-  url "https://github.com/danchamorro/quarry/releases/download/v#{version}/Quarry-v#{version}-macos-arm64.dmg",
-      verified: "github.com/danchamorro/quarry/"
+  url "https://github.com/danchamorro/quarry/releases/download/v#{version}/Quarry-v#{version}-macos-arm64.dmg"
   name "Quarry"
   desc "GPU-accelerated editor for multi-gigabyte CSV and delimited text files"
   homepage "https://quarrycsv.com/"
@@ -15,7 +14,7 @@ cask "quarry" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Quarry.app"
 
