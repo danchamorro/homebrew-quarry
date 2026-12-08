@@ -1,6 +1,6 @@
 cask "quarry" do
-  version "0.2.0-beta.9"
-  sha256 "2d70a071eba95e9c317098938239fead0f358b8dc4f2f8c1e690e07636f50a75"
+  version "0.2.0-beta.10"
+  sha256 "a221e1501533a0bd378b7588863cb5841f4a25c9cf3df6c3ce571e536edebe15"
 
   url "https://github.com/danchamorro/quarry/releases/download/v#{version}/Quarry-v#{version}-macos-arm64.dmg"
   name "Quarry"
